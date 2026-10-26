@@ -1,0 +1,287 @@
+===== TESTES DE CORRETUDE =====
+
+Demonstração (Aleatorio, n = 11, ímpar)
+Entrada: [40, 103, 8, 104, 80, 85, 45, 68, 109, 83, 22]
+Bubble Sort     [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Selection Sort  [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Shell Sort      [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Insertion Sort  [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Merge Sort      [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Quick Sort      [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Heap Sort       [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Counting Sort   [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Radix Sort      [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+Bucket Sort     [8, 22, 40, 45, 68, 80, 83, 85, 103, 104, 109]  OK
+
+Demonstração (Repetidos, n = 12, par)
+Entrada: [1, 0, 1, 0, 0, 1, 0, 1, 1, 0, 1, 0]
+Bubble Sort     [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Selection Sort  [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Shell Sort      [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Insertion Sort  [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Merge Sort      [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Quick Sort      [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Heap Sort       [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Counting Sort   [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Radix Sort      [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+Bucket Sort     [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]  OK
+
+--- Resumo (36 testes por algoritmo) ---
+Bubble Sort     36/36  OK
+Selection Sort  36/36  OK
+Shell Sort      36/36  OK
+Insertion Sort  36/36  OK
+Merge Sort      36/36  OK
+Quick Sort      36/36  OK
+Heap Sort       36/36  OK
+Counting Sort   36/36  OK
+Radix Sort      36/36  OK
+Bucket Sort     36/36  OK
+
+Todos os algoritmos passaram nos testes de corretude.
+
+Iniciando experimento... (pode demorar bastante)
+Aquecendo a JVM...
+Bubble Sort     n=10       Crescente    reps=30  média=0.000 ms
+Selection Sort  n=10       Crescente    reps=30  média=0.000 ms
+Shell Sort      n=10       Crescente    reps=30  média=0.002 ms
+Insertion Sort  n=10       Crescente    reps=30  média=0.000 ms
+Merge Sort      n=10       Crescente    reps=30  média=0.006 ms
+Quick Sort      n=10       Crescente    reps=30  média=0.000 ms
+Heap Sort       n=10       Crescente    reps=30  média=0.002 ms
+Counting Sort   n=10       Crescente    reps=30  média=0.000 ms
+Radix Sort      n=10       Crescente    reps=30  média=0.001 ms
+Bucket Sort     n=10       Crescente    reps=30  média=0.002 ms
+Bubble Sort     n=10       Decrescente  reps=30  média=0.006 ms
+Selection Sort  n=10       Decrescente  reps=30  média=0.000 ms
+Shell Sort      n=10       Decrescente  reps=30  média=0.003 ms
+Insertion Sort  n=10       Decrescente  reps=30  média=0.001 ms
+Merge Sort      n=10       Decrescente  reps=30  média=0.005 ms
+Quick Sort      n=10       Decrescente  reps=30  média=0.000 ms
+Heap Sort       n=10       Decrescente  reps=30  média=0.001 ms
+Counting Sort   n=10       Decrescente  reps=30  média=0.001 ms
+Radix Sort      n=10       Decrescente  reps=30  média=0.001 ms
+Bucket Sort     n=10       Decrescente  reps=30  média=0.002 ms
+Bubble Sort     n=10       Aleatorio    reps=30  média=0.008 ms
+Selection Sort  n=10       Aleatorio    reps=30  média=0.000 ms
+Shell Sort      n=10       Aleatorio    reps=30  média=0.003 ms
+Insertion Sort  n=10       Aleatorio    reps=30  média=0.000 ms
+Merge Sort      n=10       Aleatorio    reps=30  média=0.005 ms
+Quick Sort      n=10       Aleatorio    reps=30  média=0.000 ms
+Heap Sort       n=10       Aleatorio    reps=30  média=0.002 ms
+Counting Sort   n=10       Aleatorio    reps=30  média=0.001 ms
+Radix Sort      n=10       Aleatorio    reps=30  média=0.001 ms
+Bucket Sort     n=10       Aleatorio    reps=30  média=0.002 ms
+Bubble Sort     n=10       Repetidos    reps=30  média=0.002 ms
+Selection Sort  n=10       Repetidos    reps=30  média=0.000 ms
+Shell Sort      n=10       Repetidos    reps=30  média=0.002 ms
+Insertion Sort  n=10       Repetidos    reps=30  média=0.000 ms
+Merge Sort      n=10       Repetidos    reps=30  média=0.006 ms
+Quick Sort      n=10       Repetidos    reps=30  média=0.000 ms
+Heap Sort       n=10       Repetidos    reps=30  média=0.002 ms
+Counting Sort   n=10       Repetidos    reps=30  média=0.000 ms
+Radix Sort      n=10       Repetidos    reps=30  média=0.001 ms
+Bucket Sort     n=10       Repetidos    reps=30  média=0.002 ms
+Bubble Sort     n=100      Crescente    reps=30  média=0.003 ms
+Selection Sort  n=100      Crescente    reps=30  média=0.016 ms
+Shell Sort      n=100      Crescente    reps=30  média=0.013 ms
+Insertion Sort  n=100      Crescente    reps=30  média=0.001 ms
+Merge Sort      n=100      Crescente    reps=30  média=0.061 ms
+Quick Sort      n=100      Crescente    reps=30  média=0.001 ms
+Heap Sort       n=100      Crescente    reps=30  média=0.014 ms
+Counting Sort   n=100      Crescente    reps=30  média=0.001 ms
+Radix Sort      n=100      Crescente    reps=30  média=0.005 ms
+Bucket Sort     n=100      Crescente    reps=30  média=0.009 ms
+Bubble Sort     n=100      Decrescente  reps=30  média=0.099 ms
+Selection Sort  n=100      Decrescente  reps=30  média=0.016 ms
+Shell Sort      n=100      Decrescente  reps=30  média=0.003 ms
+Insertion Sort  n=100      Decrescente  reps=30  média=0.017 ms
+Merge Sort      n=100      Decrescente  reps=30  média=0.043 ms
+Quick Sort      n=100      Decrescente  reps=30  média=0.002 ms
+Heap Sort       n=100      Decrescente  reps=30  média=0.006 ms
+Counting Sort   n=100      Decrescente  reps=30  média=0.003 ms
+Radix Sort      n=100      Decrescente  reps=30  média=0.007 ms
+Bucket Sort     n=100      Decrescente  reps=30  média=0.009 ms
+Bubble Sort     n=100      Aleatorio    reps=30  média=0.111 ms
+Selection Sort  n=100      Aleatorio    reps=30  média=0.019 ms
+Shell Sort      n=100      Aleatorio    reps=30  média=0.006 ms
+Insertion Sort  n=100      Aleatorio    reps=30  média=0.013 ms
+Merge Sort      n=100      Aleatorio    reps=30  média=0.061 ms
+Quick Sort      n=100      Aleatorio    reps=30  média=0.004 ms
+Heap Sort       n=100      Aleatorio    reps=30  média=0.005 ms
+Counting Sort   n=100      Aleatorio    reps=30  média=0.002 ms
+Radix Sort      n=100      Aleatorio    reps=30  média=0.004 ms
+Bucket Sort     n=100      Aleatorio    reps=30  média=0.005 ms
+Bubble Sort     n=100      Repetidos    reps=30  média=0.117 ms
+Selection Sort  n=100      Repetidos    reps=30  média=0.018 ms
+Shell Sort      n=100      Repetidos    reps=30  média=0.007 ms
+Insertion Sort  n=100      Repetidos    reps=30  média=0.007 ms
+Merge Sort      n=100      Repetidos    reps=30  média=0.073 ms
+Quick Sort      n=100      Repetidos    reps=30  média=0.004 ms
+Heap Sort       n=100      Repetidos    reps=30  média=0.010 ms
+Counting Sort   n=100      Repetidos    reps=30  média=0.001 ms
+Radix Sort      n=100      Repetidos    reps=30  média=0.003 ms
+Bucket Sort     n=100      Repetidos    reps=30  média=0.010 ms
+Bubble Sort     n=1000     Crescente    reps=30  média=0.011 ms
+Selection Sort  n=1000     Crescente    reps=30  média=1.656 ms
+Shell Sort      n=1000     Crescente    reps=30  média=0.031 ms
+Insertion Sort  n=1000     Crescente    reps=30  média=0.006 ms
+Merge Sort      n=1000     Crescente    reps=30  média=0.112 ms
+Quick Sort      n=1000     Crescente    reps=30  média=0.029 ms
+Heap Sort       n=1000     Crescente    reps=30  média=0.127 ms
+Counting Sort   n=1000     Crescente    reps=30  média=0.010 ms
+Radix Sort      n=1000     Crescente    reps=30  média=0.036 ms
+Bucket Sort     n=1000     Crescente    reps=30  média=0.062 ms
+Bubble Sort     n=1000     Decrescente  reps=30  média=2.080 ms
+Selection Sort  n=1000     Decrescente  reps=30  média=1.582 ms
+Shell Sort      n=1000     Decrescente  reps=30  média=0.053 ms
+Insertion Sort  n=1000     Decrescente  reps=30  média=1.495 ms
+Merge Sort      n=1000     Decrescente  reps=30  média=0.076 ms
+Quick Sort      n=1000     Decrescente  reps=30  média=0.017 ms
+Heap Sort       n=1000     Decrescente  reps=30  média=0.191 ms
+Counting Sort   n=1000     Decrescente  reps=30  média=0.011 ms
+Radix Sort      n=1000     Decrescente  reps=30  média=0.067 ms
+Bucket Sort     n=1000     Decrescente  reps=30  média=0.022 ms
+Bubble Sort     n=1000     Aleatorio    reps=30  média=1.991 ms
+Selection Sort  n=1000     Aleatorio    reps=30  média=1.575 ms
+Shell Sort      n=1000     Aleatorio    reps=30  média=0.121 ms
+Insertion Sort  n=1000     Aleatorio    reps=30  média=0.790 ms
+Merge Sort      n=1000     Aleatorio    reps=30  média=0.122 ms
+Quick Sort      n=1000     Aleatorio    reps=30  média=0.059 ms
+Heap Sort       n=1000     Aleatorio    reps=30  média=0.158 ms
+Counting Sort   n=1000     Aleatorio    reps=30  média=0.026 ms
+Radix Sort      n=1000     Aleatorio    reps=30  média=0.086 ms
+Bucket Sort     n=1000     Aleatorio    reps=30  média=0.037 ms
+Bubble Sort     n=1000     Repetidos    reps=30  média=2.818 ms
+Selection Sort  n=1000     Repetidos    reps=30  média=1.579 ms
+Shell Sort      n=1000     Repetidos    reps=30  média=0.091 ms
+Insertion Sort  n=1000     Repetidos    reps=30  média=0.781 ms
+Merge Sort      n=1000     Repetidos    reps=30  média=0.114 ms
+Quick Sort      n=1000     Repetidos    reps=30  média=0.051 ms
+Heap Sort       n=1000     Repetidos    reps=30  média=0.142 ms
+Counting Sort   n=1000     Repetidos    reps=30  média=0.007 ms
+Radix Sort      n=1000     Repetidos    reps=30  média=0.030 ms
+Bucket Sort     n=1000     Repetidos    reps=30  média=0.024 ms
+Bubble Sort     n=10000    Crescente    reps=30  média=0.016 ms
+Selection Sort  n=10000    Crescente    reps=30  média=157.123 ms
+Shell Sort      n=10000    Crescente    reps=30  média=0.447 ms
+Insertion Sort  n=10000    Crescente    reps=30  média=0.047 ms
+Merge Sort      n=10000    Crescente    reps=30  média=0.950 ms
+Quick Sort      n=10000    Crescente    reps=30  média=0.186 ms
+Heap Sort       n=10000    Crescente    reps=30  média=1.361 ms
+Counting Sort   n=10000    Crescente    reps=30  média=0.088 ms
+Radix Sort      n=10000    Crescente    reps=30  média=0.473 ms
+Bucket Sort     n=10000    Crescente    reps=30  média=0.229 ms
+Bubble Sort     n=10000    Decrescente  reps=30  média=211.950 ms
+Selection Sort  n=10000    Decrescente  reps=30  média=156.923 ms
+Shell Sort      n=10000    Decrescente  reps=30  média=0.616 ms
+Insertion Sort  n=10000    Decrescente  reps=30  média=140.989 ms
+Merge Sort      n=10000    Decrescente  reps=30  média=0.875 ms
+Quick Sort      n=10000    Decrescente  reps=30  média=0.239 ms
+Heap Sort       n=10000    Decrescente  reps=30  média=1.304 ms
+Counting Sort   n=10000    Decrescente  reps=30  média=0.084 ms
+Radix Sort      n=10000    Decrescente  reps=30  média=0.585 ms
+Bucket Sort     n=10000    Decrescente  reps=30  média=0.176 ms
+Bubble Sort     n=10000    Aleatorio    reps=30  média=247.805 ms
+Selection Sort  n=10000    Aleatorio    reps=30  média=156.054 ms
+Shell Sort      n=10000    Aleatorio    reps=30  média=1.567 ms
+Insertion Sort  n=10000    Aleatorio    reps=30  média=72.873 ms
+Merge Sort      n=10000    Aleatorio    reps=30  média=1.539 ms
+Quick Sort      n=10000    Aleatorio    reps=30  média=0.962 ms
+Heap Sort       n=10000    Aleatorio    reps=30  média=1.675 ms
+Counting Sort   n=10000    Aleatorio    reps=30  média=0.201 ms
+Radix Sort      n=10000    Aleatorio    reps=30  média=0.617 ms
+Bucket Sort     n=10000    Aleatorio    reps=30  média=0.267 ms
+Bubble Sort     n=10000    Repetidos    reps=30  média=311.541 ms
+Selection Sort  n=10000    Repetidos    reps=30  média=157.428 ms
+Shell Sort      n=10000    Repetidos    reps=30  média=1.486 ms
+Insertion Sort  n=10000    Repetidos    reps=30  média=73.723 ms
+Merge Sort      n=10000    Repetidos    reps=30  média=1.515 ms
+Quick Sort      n=10000    Repetidos    reps=30  média=0.892 ms
+Heap Sort       n=10000    Repetidos    reps=30  média=1.733 ms
+Counting Sort   n=10000    Repetidos    reps=30  média=0.065 ms
+Radix Sort      n=10000    Repetidos    reps=30  média=0.457 ms
+Bucket Sort     n=10000    Repetidos    reps=30  média=0.303 ms
+Bubble Sort     n=100000   Crescente    reps=30  média=0.180 ms
+Selection Sort  n=100000   Crescente    reps=30  média=15557.451 ms
+Shell Sort      n=100000   Crescente    reps=30  média=5.303 ms
+Insertion Sort  n=100000   Crescente    reps=30  média=0.539 ms
+Merge Sort      n=100000   Crescente    reps=30  média=10.976 ms
+Quick Sort      n=100000   Crescente    reps=30  média=2.293 ms
+Heap Sort       n=100000   Crescente    reps=30  média=14.424 ms
+Counting Sort   n=100000   Crescente    reps=30  média=0.782 ms
+Radix Sort      n=100000   Crescente    reps=30  média=6.130 ms
+Bucket Sort     n=100000   Crescente    reps=30  média=1.795 ms
+Bubble Sort     n=100000   Decrescente  reps=30  média=24173.030 ms
+Selection Sort  n=100000   Decrescente  reps=30  média=15551.111 ms
+Shell Sort      n=100000   Decrescente  reps=30  média=7.434 ms
+Insertion Sort  n=100000   Decrescente  reps=30  média=14902.578 ms
+Merge Sort      n=100000   Decrescente  reps=30  média=10.682 ms
+Quick Sort      n=100000   Decrescente  reps=30  média=2.599 ms
+Heap Sort       n=100000   Decrescente  reps=30  média=15.443 ms
+Counting Sort   n=100000   Decrescente  reps=30  média=0.986 ms
+Radix Sort      n=100000   Decrescente  reps=30  média=7.711 ms
+Bucket Sort     n=100000   Decrescente  reps=30  média=2.187 ms
+Bubble Sort     n=100000   Aleatorio    reps=30  média=33571.959 ms
+Selection Sort  n=100000   Aleatorio    reps=30  média=15592.910 ms
+Shell Sort      n=100000   Aleatorio    reps=30  média=27.339 ms
+Insertion Sort  n=100000   Aleatorio    reps=30  média=10453.716 ms
+Merge Sort      n=100000   Aleatorio    reps=30  média=19.657 ms
+Quick Sort      n=100000   Aleatorio    reps=30  média=12.220 ms
+Heap Sort       n=100000   Aleatorio    reps=30  média=24.606 ms
+Counting Sort   n=100000   Aleatorio    reps=30  média=4.387 ms
+Radix Sort      n=100000   Aleatorio    reps=30  média=9.175 ms
+Bucket Sort     n=100000   Aleatorio    reps=30  média=3.002 ms
+Bubble Sort     n=100000   Repetidos    reps=30  média=36180.905 ms
+Selection Sort  n=100000   Repetidos    reps=30  média=15567.258 ms
+Shell Sort      n=100000   Repetidos    reps=30  média=25.991 ms
+Insertion Sort  n=100000   Repetidos    reps=30  média=10513.276 ms
+Merge Sort      n=100000   Repetidos    reps=30  média=20.058 ms
+Quick Sort      n=100000   Repetidos    reps=30  média=12.107 ms
+Heap Sort       n=100000   Repetidos    reps=30  média=26.287 ms
+Counting Sort   n=100000   Repetidos    reps=30  média=0.714 ms
+Radix Sort      n=100000   Repetidos    reps=30  média=5.683 ms
+Bucket Sort     n=100000   Repetidos    reps=30  média=2.312 ms
+Bubble Sort     n=1000000  Crescente    PULADO (O(n²) acima do limite)
+Selection Sort  n=1000000  Crescente    PULADO (O(n²) acima do limite)
+Shell Sort      n=1000000  Crescente    reps=30  média=111.816 ms
+Insertion Sort  n=1000000  Crescente    PULADO (O(n²) acima do limite)
+Merge Sort      n=1000000  Crescente    reps=30  média=301.264 ms
+Quick Sort      n=1000000  Crescente    reps=30  média=31.631 ms
+Heap Sort       n=1000000  Crescente    reps=30  média=336.933 ms
+Counting Sort   n=1000000  Crescente    reps=30  média=40.820 ms
+Radix Sort      n=1000000  Crescente    reps=30  média=224.680 ms
+Bucket Sort     n=1000000  Crescente    reps=30  média=33.850 ms
+Bubble Sort     n=1000000  Decrescente  PULADO (O(n²) acima do limite)
+Selection Sort  n=1000000  Decrescente  PULADO (O(n²) acima do limite)
+Shell Sort      n=1000000  Decrescente  reps=30  média=153.739 ms
+Insertion Sort  n=1000000  Decrescente  PULADO (O(n²) acima do limite)
+Merge Sort      n=1000000  Decrescente  reps=30  média=327.249 ms
+Quick Sort      n=1000000  Decrescente  reps=30  média=38.260 ms
+Heap Sort       n=1000000  Decrescente  reps=30  média=322.073 ms
+Counting Sort   n=1000000  Decrescente  reps=30  média=21.350 ms
+Radix Sort      n=1000000  Decrescente  reps=30  média=252.664 ms
+Bucket Sort     n=1000000  Decrescente  reps=30  média=32.137 ms
+Bubble Sort     n=1000000  Aleatorio    PULADO (O(n²) acima do limite)
+Selection Sort  n=1000000  Aleatorio    PULADO (O(n²) acima do limite)
+Shell Sort      n=1000000  Aleatorio    reps=30  média=1008.355 ms
+Insertion Sort  n=1000000  Aleatorio    PULADO (O(n²) acima do limite)
+Merge Sort      n=1000000  Aleatorio    reps=30  média=426.297 ms
+Quick Sort      n=1000000  Aleatorio    reps=30  média=217.014 ms
+Heap Sort       n=1000000  Aleatorio    reps=30  média=666.538 ms
+Counting Sort   n=1000000  Aleatorio    reps=30  média=242.733 ms
+Radix Sort      n=1000000  Aleatorio    reps=30  média=447.156 ms
+Bucket Sort     n=1000000  Aleatorio    reps=30  média=129.122 ms
+Bubble Sort     n=1000000  Repetidos    PULADO (O(n²) acima do limite)
+Selection Sort  n=1000000  Repetidos    PULADO (O(n²) acima do limite)
+Shell Sort      n=1000000  Repetidos    reps=30  média=924.903 ms
+Insertion Sort  n=1000000  Repetidos    PULADO (O(n²) acima do limite)
+Merge Sort      n=1000000  Repetidos    reps=30  média=420.750 ms
+Quick Sort      n=1000000  Repetidos    reps=30  média=221.382 ms
+Heap Sort       n=1000000  Repetidos    reps=30  média=754.270 ms
+Counting Sort   n=1000000  Repetidos    reps=30  média=192.703 ms
+Radix Sort      n=1000000  Repetidos    reps=30  média=264.747 ms
+Bucket Sort     n=1000000  Repetidos    reps=30  média=117.749 ms
+
+Experimento concluído em 105.0 minutos.
+CSVs gravados na pasta 'resultados' (2 arquivos por algoritmo).

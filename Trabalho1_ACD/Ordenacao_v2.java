@@ -11,7 +11,7 @@ public class Ordenacao_v2
 {
     static final int[] TAMANHOS = {10, 100, 1000,10000,100000,1000000};
     static final String[] ORDENS = {"Crescente", "Decrescente", "Aleatorio", "Repetidos"};
-    static final String[] ALGORITMOS = {"Bubble Sort", "Selection Sort", "Shell Sort", "Insertion Sort","Merge Sort", "Quick Sort", "Heap Sort", "Counting Sort", "Radix Sort"};
+    static final String[] ALGORITMOS = {"Bubble Sort", "Selection Sort", "Shell Sort", "Insertion Sort","Merge Sort", "Quick Sort", "Heap Sort", "Counting Sort", "Radix Sort", "Bucket Sort"};
     static final int REPETICOES = 30;
     static final int AQUECIMENTO = 3;
     static final int TAMANHO_PESADO = 100000;
@@ -19,8 +19,6 @@ public class Ordenacao_v2
     static final int TAMANHO_MAX_QUADRATICO = 100000;
     static final long SEMENTE = 42;
     static final String PASTA = "resultados";
-
-    // Tamanhos dos vetores do teste de corretude (pares e ímpares; 1 a 3 são casos de borda extras)
     static final int[] TAMANHOS_TESTE = {1, 2, 3, 10, 11, 12, 13, 14, 15};
 
     // Uso:  java Ordenacao_v2          -> testes de corretude + experimento
@@ -53,6 +51,7 @@ public class Ordenacao_v2
             case 7: heapSort(v);     break;
             case 8: countingSort(v); break;
             case 9: radixSort(v);    break;
+            case 10: bucketSort(v);  break;
         }
     }
 
@@ -583,6 +582,60 @@ public class Ordenacao_v2
         for (int i = 0; i < n; i++)
         {
             A[i] = B[i];
+        }
+    }
+    // Bucket Sort (inteiros NÃO NEGATIVOS, valores entre 0 e o maior elemento)
+    //   1) cria n baldes, cada um cobrindo uma faixa igual de valores
+    //   2) distribui cada elemento no seu balde
+    //   3) ordena cada balde com Insertion Sort
+    //   4) concatena os baldes em ordem
+    //   Os baldes ficam contíguos num vetor auxiliar (contagem + somas acumuladas).
+    public static void bucketSort(Integer[] A)
+    {
+        int n = A.length;
+        if (n <= 1) return;
+
+        int max = maxNum(A);
+        int nb = n;                         // número de baldes
+        long faixa = (long) max + 1;        // valores possíveis: 0 .. max
+
+        int[] baldeDe = new int[n];
+        int[] inicio = new int[nb + 1];
+        for (int i = 0; i < n; i++)
+        {
+            int b = (int) ((long) A[i] * nb / faixa);
+            baldeDe[i] = b;
+            inicio[b + 1]++;
+        }
+
+        for (int b = 0; b < nb; b++)
+            inicio[b + 1] += inicio[b];
+
+        Integer[] B = new Integer[n];
+        int[] proximo = Arrays.copyOf(inicio, nb);
+        for (int i = 0; i < n; i++)
+            B[proximo[baldeDe[i]]++] = A[i];
+
+        for (int b = 0; b < nb; b++)
+            insertionIntervalo(B, inicio[b], inicio[b + 1] - 1);
+
+        for (int i = 0; i < n; i++)
+            A[i] = B[i];
+    }
+
+    // Insertion Sort apenas no intervalo [lo, hi]
+    private static void insertionIntervalo(Integer[] v, int lo, int hi)
+    {
+        for (int i = lo + 1; i <= hi; i++)
+        {
+            Integer aux = v[i];
+            int j = i - 1;
+            while (j >= lo && v[j] > aux)
+            {
+                v[j + 1] = v[j];
+                j--;
+            }
+            v[j + 1] = aux;
         }
     }
     private static int maxNum(Integer[] v)
